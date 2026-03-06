@@ -1,0 +1,8 @@
+torch
+torchvision
+segment-anything
+opencv-python
+scikit-image
+matplotlib
+streamlit
+pandas
